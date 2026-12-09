@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sileach1978-glitch.github.io/thef1accountant/sitemap.xml
+Sitemap: https://thef1accountant.com/sitemap.xml
