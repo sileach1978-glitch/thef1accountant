@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 Team Accounts in Charts: Revenue, Results and Wage Bills | The F1 Accountant</title>
+<meta name="description" content="Pick a team and see its filed accounts in one chart: revenue against operating result and wage bill for the nine UK-filing F1 teams, years ended 31 December 2024 and 2025 — every figure from the Companies House filings.">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="F1 Team Accounts in Charts: Revenue, Results and Wage Bills | The F1 Accountant">
+<meta property="og:description" content="Pick a team and see its filed accounts in one chart: revenue against operating result and wage bill for the nine UK-filing F1 teams, YE2024 and YE2025.">
+<meta property="og:url" content="https://thef1accountant.com/team-charts.html">
+<meta property="og:site_name" content="The F1 Accountant">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="F1 Team Accounts in Charts: Revenue, Results and Wage Bills | The F1 Accountant">
+<meta name="twitter:description" content="Pick a team and see its filed accounts in one chart: revenue against operating result and wage bill for the nine UK-filing F1 teams, YE2024 and YE2025.">
+<style>
+  .picker{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 6px}
+  .picker button{background:var(--card);color:var(--text);border:1px solid var(--line);border-top:3px solid var(--gold);
+    font-family:"Arial Narrow","Roboto Condensed","Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.5px;
+    font-weight:700;font-size:1rem;padding:10px 16px;cursor:pointer}
+  .picker button:hover{border-color:var(--gold)}
+  .picker button[aria-pressed="true"]{background:var(--gold);color:#141414}
+  .chartbox{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--gold);padding:18px 16px 8px;margin:18px 0 8px}
+  .chartbox svg{width:100%;height:auto;display:block}
+  .legend{display:flex;flex-wrap:wrap;gap:8px 22px;margin:4px 0 10px;font-size:.88rem;color:var(--muted)}
+  .legend span{display:inline-flex;align-items:center;gap:8px}
+  .swatch{width:14px;height:14px;display:inline-block;border:1px solid var(--line)}
+  .teamnote{border-left:5px solid var(--gold);background:var(--bg2);padding:14px 18px;margin:16px 0;color:var(--muted);font-size:.95rem}
+</style>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SNDQG5K0FM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SNDQG5K0FM');
+</script>
+</head>
+<body>
+<div class="ticker"><span class="ticker-in">Nine UK-filing F1 teams · Filed accounts, years ended 31 December 2024 and 2025 · Revenue · Operating result · Wage bill · From the Companies House filings</span></div>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="index.html">THE <span>F1</span> ACCOUNTANT</a>
+  <nav><a href="index.html">Articles</a><a href="tracker.html">Tracker</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="article">
+  <div class="kicker">Interactive · Team accounts</div>
+  <h1>F1 Team Accounts in Charts: Revenue, Results and Wage Bills</h1>
+  <div class="meta">Every figure from the teams' own accounts filed at Companies House · Years ended 31 December 2024 and 31 December 2025 · £m</div>
+
+  <p>Nine of the eleven Formula 1 teams file accounts in the UK (Ferrari and Racing Bulls file abroad). Pick a team below and its filed accounts draw themselves: how much revenue came in, what the operating result was, and how much of it went on the wage bill — the three lines that tell you most of a team's financial story. Where a figure was not extracted from a filing in the channel's research, the chart leaves it blank. Nothing on this page is estimated.</p>
+
+  <div class="picker" id="picker" role="group" aria-label="Choose a team"></div>
+
+  <h2 id="teamName">McLaren</h2>
+  <p class="note" id="teamEntity">McLaren Racing Ltd · Company accounts</p>
+
+  <div class="stats" id="stats"></div>
+
+  <div class="chartbox">
+    <div class="legend">
+      <span><i class="swatch" style="background:#F5C542"></i>Revenue</span>
+      <span><i class="swatch" style="background:#57b26a"></i>Operating result — profit</span>
+      <span><i class="swatch" style="background:#d9534f"></i>Operating result — loss</span>
+      <span><i class="swatch" style="background:#ececf0"></i>Wage bill (total staff costs)</span>
+    </div>
+    <div id="chart" role="img" aria-label="Bar chart of the selected team's revenue, operating result and wage bill for YE2024 and YE2025"></div>
+    <p class="note">£m. A dash (—) means the figure was not extracted from the filing in the channel's research — left blank, never estimated.</p>
+  </div>
+
+  <div class="teamnote" id="teamNote"></div>
+
+  <h2>The numbers — as filed</h2>
+  <p id="tableIntro">Years ended 31 December. All figures £000, exactly as the filing presents them.</p>
+  <div class="figwrap"><table class="fig" id="figTable">
+    <tr><th>Line item</th><th style="text-align:right">YE2024 (£000)</th><th style="text-align:right">YE2025 (£000)</th></tr>
+  </table></div>
+
+  <h2>The full filing history</h2>
+  <p>The chart is the shop window. Every year of the selected team's filed accounts — the results, the staff-cost notes, the balance sheet and the directors' pay, with the caveats written out — is in its Team Accounts Pack; all nine teams, every year, are in the Tracker.</p>
+  <div class="watchbtns">
+    <a id="packBtn" href="https://thef1accountant.gumroad.com/l/entet">Get the McLaren pack — £3.99</a>
+    <a class="alt" href="https://thef1accountant.gumroad.com/l/tjghc">The full Tracker — every team</a>
+  </div>
+  <p class="note" id="pageLinkWrap">Read the full page: <a id="pageLink" href="mclaren-accounts.html">McLaren F1 team accounts explained</a> · <a href="tracker.html">The Tracker page — all nine team packs</a></p>
+
+  <noscript><p class="note">This chart needs JavaScript to draw. The full figures for every team are on their accounts pages — start with <a href="mclaren-accounts.html">McLaren</a> or the <a href="tracker.html">Tracker page</a>.</p></noscript>
+
+  <div class="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li>Each team's accounts for the year ended 31 December 2025, with 2024 comparatives as filed, downloaded from Companies House and read directly — the same research behind the team pages and the Team Accounts Packs.</li>
+      <li>Some YE2024 turnover figures are as compiled by BlackBook Motorsport from the filings (Alpine, Aston Martin, Haas, Red Bull Technology), and a few operating results are held at £m precision (Alpine, Aston Martin YE2025, Red Bull Technology YE2025) — each team's own page carries the detail.</li>
+      <li>Staff cost per head is calculated from the filed totals (total staff costs ÷ average employees). It blends directors' packages, senior engineers, bonuses and incentive schemes with factory, logistics and admin pay — a cost-of-workforce measure, not what any individual earns.</li>
+    </ul>
+  </div>
+
+  <p class="note">Figures on this page are accounting totals from the teams' filed accounts — not cost-cap returns. The FIA measures a defined cost base in US dollars for the F1 entrant; an accounts figure is never a cap figure. Where a figure is a reported estimate rather than a filed number, the page says so. This channel explains published company accounts; it isn't financial advice.</p>
+</main>
+
+<footer><div class="wrap"><p>The F1 Accountant explains published accounts and reported estimates; it isn't financial advice. Contact: contact@thef1accountant.com</p></div></footer>
+
+<script>
+var TEAMS = {
+  mclaren: {
+    name: "McLaren",
+    entity: "McLaren Racing Ltd (company no. 01517478) · Company accounts",
+    pack: "https://thef1accountant.gumroad.com/l/entet",
+    packLabel: "Get the McLaren pack — £3.99",
+    page: "mclaren-accounts.html",
+    pageLabel: "McLaren F1 team accounts explained",
+    note: "McLaren's YE2025 staff costs include a £136.2m charge for a cash-settled share-based payment scheme (£38.2m in YE2024) — a real charge, and £140.2m was paid out under the scheme in the year, but it is not payroll in the ordinary sense. Excluding it, YE2025 staff costs were £149.4m. The YE2024 operating result was not extracted from the filing, so it is blank.",
+    years: {
+      "2024": {revenue: 488393, operating: null, profit: 53836, staff: 165261, employees: 1123},
+      "2025": {revenue: 588483, operating: -42758, profit: -17360, staff: 285646, employees: 1246}
+    }
+  },
+  mercedes: {
+    name: "Mercedes",
+    entity: "Mercedes-Benz Grand Prix Ltd (company no. 00787446) · Group (consolidated) accounts",
+    pack: "https://thef1accountant.gumroad.com/l/robdf",
+    packLabel: "Get the Mercedes pack — £3.99",
+    page: "mercedes-accounts.html",
+    pageLabel: "Mercedes F1 team accounts explained",
+    note: "Group accounts — they exclude Mercedes-AMG High Performance Powertrains, the separate engine company, so the headcount is the chassis team only. YE2024 revenue was restated on the transition to UK-adopted IFRS. The YE2024 operating profit was not extracted from the filing, so it is blank. Mercedes is the only team in the Tracker paying its owners a substantial dividend: £125.0m in YE2025.",
+    years: {
+      "2024": {revenue: 632117, operating: null, profit: 116899, staff: 125011, employees: 1323},
+      "2025": {revenue: 633378, operating: 166707, profit: 125905, staff: 157545, employees: 1348}
+    }
+  },
+  rbt: {
+    name: "Red Bull Technology",
+    entity: "Red Bull Technology Ltd (company no. 05202976) · Group (consolidated) accounts",
+    pack: "https://thef1accountant.gumroad.com/l/hjhvce",
+    packLabel: "Get the Red Bull Technology pack — £3.99",
+    page: "red-bull-technology-accounts.html",
+    pageLabel: "Red Bull Technology accounts explained",
+    note: "The group company — it consolidates Red Bull Racing Ltd, so the race-entry company's figures are already inside these totals. YE2025 staff costs include £67.0m of compensation for loss of office, all of it to the highest-paid director; excluding it, the underlying payroll was £134.1m. YE2024 turnover is as compiled by BlackBook Motorsport from the filing, and the YE2025 operating profit is held at £m precision.",
+    years: {
+      "2024": {revenue: 491700, operating: null, profit: null, staff: 126775, employees: 969},
+      "2025": {revenue: 523501, operating: 24500, profit: 18213, staff: 201041, employees: 1100}
+    }
+  },
+  rbr: {
+    name: "Red Bull Racing",
+    entity: "Red Bull Racing Ltd (company no. 03120645) · Company accounts — the FIA-facing race-entry company",
+    pack: "https://thef1accountant.gumroad.com/l/ceqzw",
+    packLabel: "Get the Red Bull Racing pack — £3.99",
+    page: "red-bull-racing-accounts.html",
+    pageLabel: "Red Bull Racing accounts explained",
+    note: "This is the race-entry company only: 69 average employees, because most of the team's people sit in Red Bull Technology. Its figures are ALREADY INSIDE the Red Bull Technology group totals — never add the two together. YE2025 payroll includes a £33.5m compensation-for-loss-of-office payment, which is why no staff-cost-per-head figure is shown for this company: on 69 people it would be meaningless. YE2024 turnover and profit were not extracted, so they are blank.",
+    noPerHead: true,
+    years: {
+      "2024": {revenue: null, operating: null, profit: null, staff: 25960, employees: 61},
+      "2025": {revenue: 379583, operating: null, profit: 9384, staff: 96753, employees: 69}
+    }
+  },
+  williams: {
+    name: "Williams",
+    entity: "Williams Grand Prix Engineering Ltd (company no. 01297497) · Group (consolidated) accounts",
+    pack: "https://thef1accountant.gumroad.com/l/vtccgqi",
+    packLabel: "Get the Williams pack — £3.99",
+    page: "williams-accounts.html",
+    pageLabel: "Williams F1 team accounts explained",
+    note: "Group accounts. Revenue jumped 35.7% in YE2025 — the grid's largest percentage rise — on new sponsorship including the Atlassian title partnership, and the loss more than halved. The YE2024 operating result was not extracted from the filing, so it is blank.",
+    years: {
+      "2024": {revenue: 179776, operating: null, profit: -49846, staff: 84563, employees: 949},
+      "2025": {revenue: 243974, operating: -19988, profit: -25115, staff: 107455, employees: 1151}
+    }
+  },
+  alpine: {
+    name: "Alpine",
+    entity: "Alpine Racing Ltd (company no. 01806337) · Company accounts — Enstone chassis operation only",
+    pack: "https://thef1accountant.gumroad.com/l/plasra",
+    packLabel: "Get the Alpine pack — £3.99",
+    page: "alpine-accounts.html",
+    pageLabel: "Alpine F1 team accounts explained",
+    note: "The Enstone chassis operation only — the Viry-Châtillon engine operation in France is not in these accounts, so the true team-wide figures are higher. YE2024 turnover is as compiled by BlackBook Motorsport from the filing, and the operating results are held at £m precision. The swing to a YE2025 operating profit was driven by a 29.5% jump in commercial revenue from new sponsors.",
+    years: {
+      "2024": {revenue: 238500, operating: -10200, profit: -14625, staff: 78175, employees: 995},
+      "2025": {revenue: 287562, operating: 16500, profit: 8007, staff: 79127, employees: 979}
+    }
+  },
+  astonmartin: {
+    name: "Aston Martin",
+    entity: "AMR GP Ltd (company no. 11496673) · Company accounts",
+    pack: "https://thef1accountant.gumroad.com/l/aston-martin-amr-gp-team-accounts-pack",
+    packLabel: "Get the Aston Martin pack — £3.99",
+    page: "aston-martin-accounts.html",
+    pageLabel: "Aston Martin F1 team accounts explained",
+    note: "AMR GP Ltd IS the F1 team (the off-track technology arm is a separate company and is not included). Staff costs almost doubled in YE2025 as the Silverstone campus ramped up — the fastest payroll growth in the Tracker. The YE2025 operating loss is held at £m precision; the YE2024 operating result and loss for the year were not extracted from the filing, so they are blank. The company is the only balance-sheet-insolvent team in the Tracker, with net liabilities of £136.3m at YE2025.",
+    years: {
+      "2024": {revenue: 280700, operating: null, profit: null, staff: 69840, employees: 845},
+      "2025": {revenue: 344234, operating: -20400, profit: -41072, staff: 134134, employees: 996}
+    }
+  },
+  haas: {
+    name: "Haas Formula UK",
+    entity: "Haas Formula UK Ltd (company no. 09152405) · Company accounts — UK service company only",
+    pack: "https://thef1accountant.gumroad.com/l/haas-formula-uk-team-accounts-pack",
+    packLabel: "Get the Haas pack — £3.99",
+    page: "haas-accounts.html",
+    pageLabel: "Haas Formula UK accounts explained",
+    note: "This is the Banbury support operation only: its turnover is a cost-plus recharge to the US parent, Haas Formula LLC — prize money and sponsorship sit with the parent and are not in these accounts, so the revenue line is not comparable with the race teams'. YE2024 turnover is as compiled by BlackBook Motorsport from the filing; the YE2024 profit was not extracted, so it is blank. The whole-team wage bill cannot be established from public filings, and nothing here is estimated.",
+    years: {
+      "2024": {revenue: 119400, operating: null, profit: null, staff: 15546, employees: 156},
+      "2025": {revenue: 147422, operating: null, profit: 6679, staff: 19374, employees: 199}
+    }
+  },
+  cadillac: {
+    name: "Cadillac UK",
+    entity: "Cadillac's UK company (registered name and number not captured in the research) · Startup subsidiary only",
+    pack: "https://thef1accountant.gumroad.com/l/cadillac-uk-team-accounts-pack",
+    packLabel: "Get the Cadillac pack — £3.99",
+    page: "cadillac-accounts.html",
+    pageLabel: "Cadillac UK accounts explained",
+    note: "Cadillac's UK company is a startup subsidiary: the team did not race until 2026, and these accounts exclude the Fishers, Indiana HQ, General Motors' power-unit programme and the $450m anti-dilution entry fee. Only revenue and operating loss could be verified for this entity, as reported by BlackBook Motorsport and Pitch & Ledger from the UK filing — staff costs, headcount, the bottom line and the balance sheet were not in the reporting used, so they are shown blank rather than estimated. Last place on revenue is real, not a data gap: there was no racing revenue in 2025 because the team had not turned a wheel in a race. Cumulative UK operating losses since 2022: £179.4m.",
+    noPerHead: true,
+    years: {
+      "2024": {revenue: null, operating: -44700, profit: null, staff: null, employees: null},
+      "2025": {revenue: 600, operating: -120800, profit: null, staff: null, employees: null}
+    }
+  }
+};
+var ORDER = ["mclaren","mercedes","rbt","rbr","williams","alpine","astonmartin","haas","cadillac"];
+var YEARS = ["2024","2025"];
+var METRICS = [
+  {key:"revenue", label:"Revenue", color:"#F5C542"},
+  {key:"operating", label:"Operating result", color:null},
+  {key:"staff", label:"Wage bill", color:"#ececf0"}
+];
+
+function fmtM(v){ /* £000 -> £m string */
+  if (v === null || v === undefined) return "—";
+  var m = Math.abs(v)/1000;
+  var s = "£" + m.toFixed(1) + "m";
+  return v < 0 ? s + " loss" : s;
+}
+function fmtPlainM(v){
+  if (v === null || v === undefined) return "—";
+  var m = v/1000;
+  return (m < 0 ? "−£" : "£") + Math.abs(m).toFixed(1) + "m";
+}
+function fmtK(v){
+  if (v === null || v === undefined) return "—";
+  var s = Math.abs(v).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  return v < 0 ? "(" + s + ")" : s;
+}
+function fmtNum(v){
+  if (v === null || v === undefined) return "—";
+  return v.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+}
+
+function buildPicker(){
+  var p = document.getElementById("picker");
+  ORDER.forEach(function(id){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.textContent = TEAMS[id].name;
+    b.setAttribute("aria-pressed", id === "mclaren" ? "true" : "false");
+    b.addEventListener("click", function(){ selectTeam(id); });
+    p.appendChild(b);
+  });
+}
+
+function drawChart(t){
+  var W = 760, H = 430, mL = 48, mR = 12, mT = 30, mB = 40;
+  var plotW = W - mL - mR, plotH = H - mT - mB;
+  var maxV = 0, minV = 0;
+  YEARS.forEach(function(y){
+    METRICS.forEach(function(mt){
+      var v = t.years[y][mt.key];
+      if (v !== null && v !== undefined){ if (v > maxV) maxV = v; if (v < minV) minV = v; }
+    });
+  });
+  var top = Math.ceil(maxV/100000)*100000, bot = Math.floor(minV/100000)*100000;
+  if (top === 0) top = 100000;
+  var range = top - bot;
+  function Y(v){ return mT + plotH * (top - v) / range; }
+  var zeroY = Y(0);
+  var out = [];
+  out.push('<svg viewBox="0 0 ' + W + ' ' + H + '" xmlns="http://www.w3.org/2000/svg" font-family="Arial Narrow, Roboto Condensed, Helvetica Neue, Arial, sans-serif">');
+  /* gridlines every £100m */
+  for (var g = bot; g <= top; g += 100000){
+    var gy = Y(g);
+    out.push('<line x1="' + mL + '" y1="' + gy + '" x2="' + (W - mR) + '" y2="' + gy + '" stroke="' + (g === 0 ? "#ececf0" : "#2a2a33") + '" stroke-width="' + (g === 0 ? 2 : 1) + '"/>');
+    out.push('<text x="' + (mL - 6) + '" y="' + (gy + 4) + '" fill="#a7a7b3" font-size="15" text-anchor="end">' + (g/1000) + '</text>');
+  }
+  out.push('<text x="14" y="' + (mT + plotH/2) + '" fill="#a7a7b3" font-size="15" text-anchor="middle" transform="rotate(-90 14 ' + (mT + plotH/2) + ')">£m</text>');
+  var groupW = plotW / YEARS.length;
+  var barW = 62, gap = 18, clusterW = 3*barW + 2*gap;
+  YEARS.forEach(function(y, yi){
+    var gx = mL + yi*groupW + (groupW - clusterW)/2;
+    METRICS.forEach(function(mt, mi){
+      var v = t.years[y][mt.key];
+      var x = gx + mi*(barW + gap);
+      if (v === null || v === undefined){
+        out.push('<text x="' + (x + barW/2) + '" y="' + (zeroY - 8) + '" fill="#a7a7b3" font-size="19" text-anchor="middle">—</text>');
+        return;
+      }
+      var color = mt.color || (v >= 0 ? "#57b26a" : "#d9534f");
+      var yTop = Y(Math.max(v, 0)), yBot = Y(Math.min(v, 0));
+      out.push('<rect x="' + x + '" y="' + yTop + '" width="' + barW + '" height="' + Math.max(yBot - yTop, 2) + '" fill="' + color + '"/>');
+      var label = fmtPlainM(v);
+      var ly = v >= 0 ? yTop - 7 : yBot + 16;
+      out.push('<text x="' + (x + barW/2) + '" y="' + ly + '" fill="#ececf0" font-size="17" font-weight="700" text-anchor="middle">' + label + '</text>');
+    });
+    out.push('<text x="' + (mL + yi*groupW + groupW/2) + '" y="' + (H - 14) + '" fill="#F5C542" font-size="19" font-weight="700" letter-spacing="1.5" text-anchor="middle">YE' + y + '</text>');
+  });
+  out.push('</svg>');
+  document.getElementById("chart").innerHTML = out.join("");
+}
+
+function renderStats(t){
+  var y = t.years["2025"];
+  var perHead = null;
+  if (!t.noPerHead && y.staff !== null && y.employees){
+    perHead = "£" + Math.round(y.staff*1000/y.employees).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  var cells = [
+    [fmtM(y.revenue), "Revenue, YE2025"],
+    [y.operating === null ? "—" : fmtM(y.operating), "Operating " + (y.operating !== null && y.operating < 0 ? "loss" : "profit") + ", YE2025"],
+    [y.profit === null ? "—" : fmtM(y.profit), (y.profit !== null && y.profit < 0 ? "Loss" : "Profit") + " for the year, YE2025"],
+    [fmtM(y.staff), "Total staff costs, YE2025"],
+    [fmtNum(y.employees), "Average employees, YE2025"],
+    [perHead === null ? "—" : perHead, "Staff cost per employee, YE2025 (calculated)"]
+  ];
+  document.getElementById("stats").innerHTML = cells.map(function(c){
+    return '<div class="stat"><b>' + c[0] + '</b><span>' + c[1] + '</span></div>';
+  }).join("");
+}
+
+function renderTable(t){
+  var rows = [
+    ["Revenue / turnover", "revenue"],
+    ["Operating profit / (loss)", "operating"],
+    ["Profit / (loss) for the year", "profit"],
+    ["Total staff costs", "staff"],
+    ["Average employees", "employees"]
+  ];
+  var html = '<tr><th>Line item</th><th style="text-align:right">YE2024 (£000)</th><th style="text-align:right">YE2025 (£000)</th></tr>';
+  rows.forEach(function(r){
+    var a = t.years["2024"][r[1]], b = t.years["2025"][r[1]];
+    if (r[1] === "employees"){
+      html += '<tr><td>' + r[0] + '</td><td class="num">' + fmtNum(a) + '</td><td class="num">' + fmtNum(b) + '</td></tr>';
+    } else {
+      html += '<tr><td>' + r[0] + '</td><td class="num">' + fmtK(a) + '</td><td class="num">' + fmtK(b) + '</td></tr>';
+    }
+  });
+  document.getElementById("figTable").innerHTML = html;
+}
+
+function selectTeam(id){
+  var t = TEAMS[id];
+  var btns = document.getElementById("picker").children;
+  for (var i = 0; i < btns.length; i++){
+    btns[i].setAttribute("aria-pressed", ORDER[i] === id ? "true" : "false");
+  }
+  document.getElementById("teamName").textContent = t.name;
+  document.getElementById("teamEntity").textContent = t.entity;
+  document.getElementById("teamNote").textContent = t.note;
+  document.getElementById("packBtn").href = t.pack;
+  document.getElementById("packBtn").textContent = t.packLabel;
+  document.getElementById("pageLink").href = t.page;
+  document.getElementById("pageLink").textContent = t.pageLabel;
+  document.getElementById("chart").setAttribute("aria-label",
+    "Bar chart of " + t.name + "'s revenue, operating result and wage bill for YE2024 and YE2025");
+  renderStats(t);
+  drawChart(t);
+  renderTable(t);
+}
+
+buildPicker();
+selectTeam("mclaren");
+</script>
+</body>
+</html>
