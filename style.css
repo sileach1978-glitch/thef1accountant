@@ -123,3 +123,10 @@ table.fig td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:
   .card{transition:none}
   .card:hover{transform:none}
 }
+
+/* Mailing list signup */
+.signup-block{background:var(--bg2);border-top:3px solid var(--gold)}
+.signup-block h2{font-size:1.8rem;font-weight:900;margin-bottom:6px}
+.signup-block h2::after{content:"";display:block;width:74px;height:5px;background:var(--gold);margin-top:8px}
+.signup-block p{color:var(--muted);max-width:620px;margin-bottom:20px}
+.signup-block .signup-fallback{margin:18px 0 0}
