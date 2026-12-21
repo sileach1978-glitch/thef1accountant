@@ -76,6 +76,9 @@ table.fig td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:
 .watchbtns a{background:var(--gold);color:#141414;font-weight:800;text-transform:uppercase;letter-spacing:1px;font-size:.85rem;padding:12px 20px;transform:skewX(-12deg)}
 .watchbtns a.alt{background:var(--gold-dim);color:#141414}
 .watchbtns a:hover{text-decoration:none;filter:brightness(1.12)}
+.freebie{background:linear-gradient(115deg,#1d1a10 60%,var(--card));border:1px solid var(--line);border-left:6px solid var(--gold);padding:22px 24px;margin:28px 0}
+.freebie h2{margin-top:0}
+.freebie .btn{margin-top:6px}
 .sources{background:var(--bg2);border:1px solid var(--line);border-left:5px solid var(--gold);padding:20px 24px;margin:28px 0}
 .sources h2{margin-top:0;font-size:1.35rem}
 .sources h2::after{display:none}
