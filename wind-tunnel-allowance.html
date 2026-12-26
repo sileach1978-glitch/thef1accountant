@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>F1 Wind Tunnel Allowance by Championship Position — The Full FIA Scale | The F1 Accountant</title>
+<link rel="canonical" href="https://thef1accountant.com/wind-tunnel-allowance.html">
+<meta name="description" content="The FIA's aerodynamic testing scale in full: the champions test at 70% of the baseline, last place at 115% — every position's wind-tunnel runs and CFD allowance, with a calculator and the McLaren consolation worked through.">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="article">
+<meta property="og:title" content="F1 Wind Tunnel Allowance by Championship Position — The Full FIA Scale | The F1 Accountant">
+<meta property="og:description" content="Third place or fourth? The same standings table that pays the prize money also rations the wind tunnel — 80% against 85%, sixteen runs a testing period. The full published scale, and a calculator.">
+<meta property="og:url" content="https://thef1accountant.com/wind-tunnel-allowance.html">
+<meta property="og:image" content="https://i.ytimg.com/vi/j3FagUGRu0k/hqdefault.jpg">
+<meta property="og:site_name" content="The F1 Accountant">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="F1 Wind Tunnel Allowance by Championship Position — The Full FIA Scale | The F1 Accountant">
+<meta name="twitter:description" content="The champions test at 70% of the baseline; last place gets 115%. Every position's wind-tunnel runs and CFD allowance from the FIA's published scale — plus what one point in Abu Dhabi was worth in testing time.">
+<meta name="twitter:image" content="https://i.ytimg.com/vi/j3FagUGRu0k/hqdefault.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "F1 Wind Tunnel Allowance by Championship Position — The Full FIA Scale",
+  "description": "The FIA's aerodynamic testing restrictions in full: Coefficient C from 70% for the champions to 115% for last place, every position's wind-tunnel runs and CFD allowance per testing period, and the McLaren consolation from Abu Dhabi worked through.",
+  "image": "https://i.ytimg.com/vi/j3FagUGRu0k/hqdefault.jpg",
+  "author": {
+    "@type": "Organization",
+    "name": "The F1 Accountant"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "The F1 Accountant"
+  },
+  "mainEntityOfPage": "https://thef1accountant.com/wind-tunnel-allowance.html",
+  "datePublished": "2026-12-26"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question", "name": "How much wind tunnel time does the F1 champion get?", "acceptedAnswer": {"@type": "Answer", "text": "70% of the baseline allowance under the FIA's aerodynamic testing restrictions: 224 wind-tunnel runs and 1,400 new CFD geometries per Aerodynamic Testing Period (calculated from the published scale)."}},
+    {"@type": "Question", "name": "How much wind tunnel time does the last-placed F1 team get?", "acceptedAnswer": {"@type": "Answer", "text": "115% of the baseline — 368 wind-tunnel runs and 2,300 new CFD geometries per testing period (calculated). A new team gets the same 115%."}},
+    {"@type": "Question", "name": "What is the baseline F1 aerodynamic testing allowance?", "acceptedAnswer": {"@type": "Answer", "text": "At 100% (Coefficient C = 100%, the seventh-placed team), the FIA baseline per Aerodynamic Testing Period is 320 wind-tunnel runs, 80 hours of wind-on time, 400 hours of tunnel occupancy, 2,000 new CFD geometries and 6 MAUh of CFD compute (FIA 2026 Operational Regulations, Section F, Article F4.6.1)."}},
+    {"@type": "Question", "name": "How much more testing did McLaren get for finishing fourth instead of third in 2026?", "acceptedAnswer": {"@type": "Answer", "text": "Fourth place carries a coefficient of 85% against third place's 80% — 272 wind-tunnel runs against 256, and 1,700 CFD geometries against 1,600, in each of the first three testing periods of 2027 (calculated from the FIA scale and the final 2026 standings)."}}
+  ]
+}
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SNDQG5K0FM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-SNDQG5K0FM');
+</script>
+<style>
+  .calc{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--gold);padding:22px 24px;margin:26px 0}
+  .calc h2{margin-top:0}
+  .calc label{font-weight:700;text-transform:uppercase;letter-spacing:1px;font-size:.82rem;color:var(--muted);display:block;margin-bottom:8px}
+  .calc select{width:100%;max-width:420px;background:var(--bg);color:var(--text);border:1px solid var(--line);padding:12px 14px;font-size:1.05rem;margin-bottom:18px}
+  .calc .outs{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+  .calc .out{background:var(--bg);border:1px solid var(--line);border-bottom:4px solid var(--gold);padding:12px 14px}
+  .calc .out b{display:block;font-size:1.5rem;color:#fff;font-family:"Arial Narrow",Arial,sans-serif;line-height:1.1}
+  .calc .out span{color:var(--muted);font-size:.74rem;text-transform:uppercase;letter-spacing:.6px}
+  .calc .calc-note{color:var(--muted);font-size:.88rem;margin:14px 0 0}
+  table.fig tr.hl td{background:#26221a;font-weight:700}
+</style>
+</head>
+<body>
+<div class="ticker"><span class="ticker-in">Explainers · Aerodynamic testing · Champions test at 70% · Last place at 115% · One Abu Dhabi place: +16 tunnel runs a testing period (calculated)</span></div>
+<header class="site"><div class="wrap nav">
+  <a class="brand" href="index.html">THE <span>F1</span> ACCOUNTANT</a>
+  <nav><a href="index.html">Articles</a><a href="tracker.html">Tracker</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="article">
+  <div class="kicker">Explainer · Aerodynamic testing</div>
+  <h1>The F1 Wind Tunnel Allowance: What Every Championship Place Is Worth in Testing Time</h1>
+  <div class="meta">26 December 2026 · Figures are labelled throughout: published regulation (the FIA's Operational Regulations), reported (published reporting), calculated (arithmetic on the published scale) and modelled (this channel's prize-money model). The scale is the FIA's; the cash values are not — the FIA publishes no price for a wind-tunnel run, and none is estimated here</div>
+
+  <!-- New Short embed goes here once published; the existing consolation Short is linked below -->
+  <div class="watchbtns">
+    <a href="https://youtube.com/shorts/j3FagUGRu0k">Watch the Short: McLaren's Consolation</a>
+    <a class="alt" href="abu-dhabi-10-million.html">Read the Abu Dhabi $10 million test</a>
+  </div>
+
+  <p>The Constructors' Championship table pays out twice. The first payout is the one this site usually covers: prize money, divided by finishing position. The second is quieter and, over a season, possibly worth more: the same table rations each team's aerodynamic development. Under the FIA's Aerodynamic Testing Restrictions — the ATR — the better a team finishes, the less wind-tunnel and CFD testing it is allowed. The champions develop under the tightest ration on the grid; the team that finishes last gets the loosest. This page sets out the full published scale, position by position, with a calculator — and then works the case that made the trade visible: Abu Dhabi 2026, where one point moved McLaren from third to fourth, cost the team prize money on every published model, and handed it extra testing time in the same stroke.</p>
+
+  <div class="stats">
+    <div class="stat"><b>70%</b><span>The champions' share of the baseline testing allowance — Coefficient C, published regulation</span></div>
+    <div class="stat"><b>115%</b><span>Last place — and any new team — published regulation</span></div>
+    <div class="stat"><b>320 runs</b><span>The baseline per testing period at 100%: 320 wind-tunnel runs, 2,000 new CFD geometries</span></div>
+    <div class="stat"><b>+16 runs</b><span>McLaren's consolation per testing period: fourth place's allowance over third's — calculated</span></div>
+  </div>
+
+  <div class="qa">
+    <h2>Quick answers</h2>
+    <h3>How much wind tunnel time does the F1 champion get?</h3>
+    <p>70% of the baseline: 224 wind-tunnel runs and 1,400 new CFD geometries in each testing period (calculated from the published scale) — <a href="#the-scale">the full scale</a>.</p>
+    <h3>How much does the last-placed team get?</h3>
+    <p>115% of the baseline — 368 runs and 2,300 CFD geometries per testing period (calculated). A brand-new team is classed the same way — <a href="#the-scale">the full scale</a>.</p>
+    <h3>What is the baseline allowance?</h3>
+    <p>At 100% — the seventh-placed team's coefficient — one testing period allows 320 wind-tunnel runs, 80 hours of wind-on time, 400 hours of tunnel occupancy, 2,000 new CFD geometries and 6 MAUh of CFD compute (published regulation) — <a href="#how-it-works">how the scale works</a>.</p>
+    <h3>What did fourth place give McLaren that third would not?</h3>
+    <p>A coefficient of 85% instead of 80%: sixteen more wind-tunnel runs and a hundred more CFD geometries in every testing period the 2026 table governs (calculated) — <a href="#abu-dhabi">the worked example</a>.</p>
+  </div>
+
+  <h2 id="how-it-works">How the scale works</h2>
+  <p>The rules sit in Article F4 of the FIA's 2026 Operational Regulations (Section F). The year is divided into six Aerodynamic Testing Periods (ATPs). For each period the FIA sets a baseline allowance — the 100% line — and multiplies it by a coefficient, C, fixed by championship position. The baseline at 100%, per testing period, is 320 restricted wind-tunnel runs, 80 hours of wind-on time, 400 hours of tunnel occupancy, 2,000 new CFD geometries (the regulations call them RATGs) and 6 MAUh of CFD compute. Runs and geometries are rounded up to the nearest whole number after the multiplication, per Article F4.6.1.</p>
+  <p>Position is taken from the previous year's final Constructors' standings for the first three testing periods of a season, then reset: the last three periods use the standings as they stand at the end of the third period. So a team's ration can change mid-season — climb the table by the summer and the second half of the year is tested under a smaller allowance. The scale itself runs in five-point steps: 70% for the champions, rising place by place to 115% for tenth or lower, with a new team classed at 115% alongside them.</p>
+
+  <h2 id="the-scale">The full scale</h2>
+  <p>Every figure below is per testing period. The percentages are the FIA's published coefficients; the runs, hours and geometry counts are calculated from them and the published baseline, exactly as the regulations prescribe.</p>
+  <div class="figwrap"><table class="fig">
+    <tr><th>Championship position</th><th style="text-align:right">Coefficient C</th><th style="text-align:right">Wind-tunnel runs</th><th style="text-align:right">Wind-on hours</th><th style="text-align:right">Occupancy hours</th><th style="text-align:right">New CFD geometries</th><th style="text-align:right">CFD compute (MAUh)</th><th>Status</th></tr>
+    <tr><td>1st</td><td class="num">70%</td><td class="num">224</td><td class="num">56</td><td class="num">280</td><td class="num">1,400</td><td class="num">4.2</td><td>C published; counts calculated</td></tr>
+    <tr><td>2nd</td><td class="num">75%</td><td class="num">240</td><td class="num">60</td><td class="num">300</td><td class="num">1,500</td><td class="num">4.5</td><td>C published; counts calculated</td></tr>
+    <tr><td>3rd</td><td class="num">80%</td><td class="num">256</td><td class="num">64</td><td class="num">320</td><td class="num">1,600</td><td class="num">4.8</td><td>C published; counts calculated</td></tr>
+    <tr><td>4th</td><td class="num">85%</td><td class="num">272</td><td class="num">68</td><td class="num">340</td><td class="num">1,700</td><td class="num">5.1</td><td>C published; counts calculated</td></tr>
+    <tr><td>5th</td><td class="num">90%</td><td class="num">288</td><td class="num">72</td><td class="num">360</td><td class="num">1,800</td><td class="num">5.4</td><td>C published; counts calculated</td></tr>
+    <tr><td>6th</td><td class="num">95%</td><td class="num">304</td><td class="num">76</td><td class="num">380</td><td class="num">1,900</td><td class="num">5.7</td><td>C published; counts calculated</td></tr>
+    <tr><td>7th</td><td class="num">100%</td><td class="num">320</td><td class="num">80</td><td class="num">400</td><td class="num">2,000</td><td class="num">6.0</td><td>Published baseline</td></tr>
+    <tr><td>8th</td><td class="num">105%</td><td class="num">336</td><td class="num">84</td><td class="num">420</td><td class="num">2,100</td><td class="num">6.3</td><td>C published; counts calculated</td></tr>
+    <tr><td>9th</td><td class="num">110%</td><td class="num">352</td><td class="num">88</td><td class="num">440</td><td class="num">2,200</td><td class="num">6.6</td><td>C published; counts calculated</td></tr>
+    <tr><td>10th or lower / new team</td><td class="num">115%</td><td class="num">368</td><td class="num">92</td><td class="num">460</td><td class="num">2,300</td><td class="num">6.9</td><td>C published; counts calculated</td></tr>
+  </table></div>
+  <p>Read the ends of the scale against each other: the last-placed team is allowed 368 wind-tunnel runs in a period where the champions are allowed 224 — 144 more runs, and 900 more CFD geometries. That is the deliberate design of the system: success is taxed in development time, exactly as it is rewarded in prize money, and the two scales pull in opposite directions off the same table.</p>
+
+  <div class="calc">
+    <h2>The calculator</h2>
+    <label for="wt-pos">Championship finishing position</label>
+    <select id="wt-pos">
+      <option value="1">1st</option>
+      <option value="2">2nd</option>
+      <option value="3">3rd</option>
+      <option value="4" selected>4th</option>
+      <option value="5">5th</option>
+      <option value="6">6th</option>
+      <option value="7">7th</option>
+      <option value="8">8th</option>
+      <option value="9">9th</option>
+      <option value="10">10th or lower / new team</option>
+    </select>
+    <div class="outs">
+      <div class="out"><b id="wt-c">85%</b><span>Coefficient C</span></div>
+      <div class="out"><b id="wt-runs">272</b><span>Wind-tunnel runs per ATP</span></div>
+      <div class="out"><b id="wt-windon">68</b><span>Wind-on hours per ATP</span></div>
+      <div class="out"><b id="wt-occ">340</b><span>Occupancy hours per ATP</span></div>
+      <div class="out"><b id="wt-cfd">1,700</b><span>New CFD geometries per ATP</span></div>
+      <div class="out"><b id="wt-mauh">5.1</b><span>CFD compute (MAUh) per ATP</span></div>
+    </div>
+    <p class="calc-note">Per Aerodynamic Testing Period (six per year). Coefficients are the FIA's published scale (2026 Operational Regulations, Section F, Article F4.6.1); the counts are calculated from the published 100% baseline — 320 runs, 80 wind-on hours, 400 occupancy hours, 2,000 geometries, 6 MAUh — with runs and geometries rounded up, as the regulations prescribe.</p>
+    <p class="calc-note">Penalty adjustment: the calculator shows the published scale. Williams' 2025 cost-cap settlement subtracts 1.5 percentage points from Coefficient C for twelve months from 23 November 2026, so for 9th place in ATPs 1–3 of 2027 the effective coefficient is 108.5% — 348 wind-tunnel runs and 2,170 CFD geometries per period (calculated), not the 110% / 352 runs / 2,200 geometries the base scale shows.</p>
+  </div>
+
+  <h2 id="abu-dhabi">The worked example: one point in Abu Dhabi</h2>
+  <p>The 2026 championship ended with the tightest possible version of this trade. Red Bull took third place on 485 points; McLaren finished fourth on 484 — one point behind, after a five-second penalty at the finale flipped the order and McLaren's Right of Review was rejected, making the table final. Sky Sports' F1 Show priced the lost place at $10 million of prize money. Tested against the records, that figure is unproven — the top of the range: this channel's prize-money model, run on Liberty Media's filed $1,400 million of team payments, values every place at $7.6 million (modelled; third $118.4 million against fourth's $110.7 million), and the standard published model puts a place at $8.5 million (reported). And the word "cost" overstates the mechanism in any case: no money left McLaren's account — the difference is revenue the team will not receive in 2027, not a bill it has to pay.</p>
+  <p>What the headline left out is the second ledger. Because the 2026 table sets the allowances for the first three testing periods of 2027, the lost place changed McLaren's ration as well as its revenue. Third place tests at 80%: 256 wind-tunnel runs and 1,600 CFD geometries a period. Fourth place tests at 85%: 272 runs and 1,700 geometries. The consolation, as reported at the time, was "roughly five per cent more allowance" — on the published scale that is exactly the five-point coefficient gap, and in counts it is sixteen more runs and a hundred more geometries in every one of the three periods: 48 more runs and 300 more geometries before the scale resets at mid-season (calculated). The place took money away with one hand and handed back development time with the other.</p>
+  <div class="figwrap"><table class="fig">
+    <tr><th>2026 finish (final)</th><th>Team</th><th style="text-align:right">Points</th><th style="text-align:right">Coefficient C</th><th style="text-align:right">Runs per ATP</th><th style="text-align:right">CFD geometries per ATP</th><th>Status</th></tr>
+    <tr><td>1st</td><td>Mercedes</td><td class="num">736</td><td class="num">70%</td><td class="num">224</td><td class="num">1,400</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>2nd</td><td>Ferrari</td><td class="num">545</td><td class="num">75%</td><td class="num">240</td><td class="num">1,500</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>3rd</td><td>Red Bull</td><td class="num">485</td><td class="num">80%</td><td class="num">256</td><td class="num">1,600</td><td>Standings reported; counts calculated</td></tr>
+    <tr class="hl"><td>4th</td><td>McLaren</td><td class="num">484</td><td class="num">85%</td><td class="num">272</td><td class="num">1,700</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>5th</td><td>Racing Bulls</td><td class="num">116</td><td class="num">90%</td><td class="num">288</td><td class="num">1,800</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>6th</td><td>Alpine</td><td class="num">89</td><td class="num">95%</td><td class="num">304</td><td class="num">1,900</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>7th</td><td>Haas</td><td class="num">32</td><td class="num">100%</td><td class="num">320</td><td class="num">2,000</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>8th</td><td>Audi</td><td class="num">29</td><td class="num">105%</td><td class="num">336</td><td class="num">2,100</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>9th</td><td>Williams</td><td class="num">16</td><td class="num">110% (108.5% effective)</td><td class="num">352 (348 effective)</td><td class="num">2,200 (2,170 effective)</td><td>Standings reported; counts calculated — base scale values, with Williams' effective post-penalty values for ATPs 1–3 of 2027 in brackets (see penalty note below)</td></tr>
+    <tr><td>10th</td><td>Aston Martin</td><td class="num">7</td><td class="num">115%</td><td class="num">368</td><td class="num">2,300</td><td>Standings reported; counts calculated</td></tr>
+    <tr><td>11th</td><td>Cadillac</td><td class="num">0</td><td class="num">115%</td><td class="num">368</td><td class="num">2,300</td><td>New team classed at 115%; counts calculated</td></tr>
+  </table></div>
+  <p>One line of that table carries an asterisk the scale alone does not show. Williams' 2025 cost-cap settlement — an Accepted Breach Agreement with the FIA, published in November 2026 — includes a minor sporting penalty of 1.5 percentage points off Coefficient C for twelve months from 23 November 2026. While that penalty runs — covering ATPs 1–3 of 2027 — Williams' effective coefficient is 108.5% rather than 110% (calculated from the published agreement and the scale). At 108.5% the counts are 348 wind-tunnel runs and 2,170 CFD geometries per period (calculated, rounded up as the regulations prescribe) — the "effective" figures shown alongside the base scale values in the table above. A worked example in the agreement itself takes a coefficient of 90% down to 88.5%.</p>
+
+  <h2>The coefficient is also the penalty lever</h2>
+  <p>Williams' case is the second time the FIA has reached for the coefficient as a sanction. Red Bull's 2021 cost-cap breach — the only other overspend the FIA has ever found — was settled with, alongside a $7 million fine, a 10% reduction in the team's wind-tunnel and CFD limits for twelve months; the agreement's own example takes a coefficient of 70% down to 63%. That is the scale doing double duty: it is both the sport's levelling mechanism and its enforcement currency. A team caught overspending does not only pay money. It pays in the same units this page counts — runs and geometries, the raw material of next year's car.</p>
+
+  <h2>What the scale cannot tell you</h2>
+  <p>Two honest limits. First, an allowance is a ration, not a result: the regulations cap how much testing a team may do, and nothing in them prices what an extra run is worth in lap time or in money. The FIA publishes no cash value for a wind-tunnel run, and this page does not invent one — the Abu Dhabi trade can be counted exactly in runs and geometries, and only modelled in dollars. Second, the scale is not fixed for the year: the mid-season reset means the table above governs the first three testing periods of 2027 only. What the records do show is the shape of the bargain the sport has written into its own rulebook. Every place on the championship table is priced twice — once in the prize fund, and once in the tunnel — and the two prices move in opposite directions.</p>
+
+  <div class="sources">
+    <h2>Sources</h2>
+    <ul>
+      <li><a href="https://www.fia.com/system/files/documents/fia_2026_f1_regulations_-_section_f_operational_-_iss_09_-_2026-06-25.pdf">FIA, 2026 Formula 1 Regulations — Section F (Operational), Article F4 (Aerodynamic Testing Restrictions), F4.6.1</a> — the baseline limits at 100% (320 wind-tunnel runs, 80 wind-on hours, 400 occupancy hours, 2,000 new CFD geometries, 6 MAUh per testing period), the Coefficient C table (70% for first place rising in five-point steps to 115% for tenth or lower and new teams), the rounding rule, and the mid-season reset of positions.</li>
+      <li>FIA, public summary of the Accepted Breach Agreement between Red Bull Racing and the FIA, 28 October 2022 — the 10% reduction in Restricted Wind Tunnel Testing and Restricted CFD limits for twelve months, with the agreement's worked example (a coefficient of 70% falling to 63%).</li>
+      <li>FIA, public summary of the Accepted Breach Agreement between Williams Grand Prix Engineering and the FIA, 25 November 2026 — the subtraction of 1.5 percentage points from Coefficient C for twelve months from 23 November 2026, with the agreement's worked example (90% to 88.5%).</li>
+      <li>Final 2026 Constructors' Championship standings (official final table, as published by formula1.com-based tables): Mercedes 736; Ferrari 545; Red Bull 485; McLaren 484; Racing Bulls 116; Alpine 89; Haas 32; Audi 29; Williams 16; Aston Martin 7; Cadillac 0 — final after McLaren's Right of Review was rejected on 12 December 2026.</li>
+      <li>Destination Formula 1, finale report, December 2026 — the reporting behind the consolation: fourth place carrying roughly 5% more aerodynamic testing allowance than third.</li>
+      <li>Liberty Media Corporation, filed results — team payments of $1,400 million for 2025, the filed fund on which this channel's prize-money model (F1 Team Accounts Tracker v2.1) values one Constructors' place at $7.6 million (modelled): third $118.4 million, fourth $110.7 million.</li>
+    </ul>
+  </div>
+
+  <p class="note">Figures in this article come from the FIA's published regulations and Accepted Breach Agreements, the final published championship standings, and this channel's prize-money model run on Liberty Media's filed team payments. Where a figure is reported, calculated or modelled, the article says so. This channel explains published figures; it isn't financial advice. Every team's full filing history is in the <a href="https://thef1accountant.gumroad.com/l/tjghc">F1 Team Accounts Tracker</a>.</p>
+
+  <div class="readnext">
+    <h2>Read next</h2>
+    <div class="rn-grid">
+      <a class="rn-card" href="abu-dhabi-10-million.html"><span>The claim tested</span>Sky Said One Point Cost McLaren $10 Million — the Filed Fund Says $7.6M</a>
+      <a class="rn-card" href="prize-money-by-team-2026.html"><span>Prize money</span>What Each Team Actually Gets: 2026 Prize-Money Payouts by Team</a>
+      <a class="rn-card" href="cost-cap-explained.html"><span>Explainer</span>The F1 Cost Cap Explained</a>
+      <a class="rn-card" href="car-costs.html"><span>Car costs</span>Building an F1 Car: What the Filed Accounts Show</a>
+      <a class="rn-card" href="liberty-accounts.html"><span>The owner's accounts</span>F1's Own Money: Inside Liberty's $2.5 Billion Accounts</a>
+    </div>
+  </div>
+</main>
+
+<section class="signup-block"><div class="wrap">
+  <h2>The F1 Accounts Cheat Sheet — free</h2>
+  <p>The 2025 season in one page — every team's revenue, result and wage bill from the filed accounts. Join The Filing, the free weekly email, and the cheat sheet is yours.</p>
+  <script async data-uid="4333a55338" src="https://thef1accountant.kit.com/4333a55338/index.js"></script>
+  <p class="signup-fallback"><a href="https://thef1accountant.kit.com/62427f36c9">Or sign up here</a></p>
+</div></section>
+
+<footer><div class="wrap"><p>The F1 Accountant explains published accounts and reported estimates; it isn't financial advice. Contact: contact@thef1accountant.com</p></div></footer>
+
+<script>
+(function(){
+  var scale = {
+    1:{c:70, runs:224, windon:56, occ:280, cfd:1400, mauh:"4.2"},
+    2:{c:75, runs:240, windon:60, occ:300, cfd:1500, mauh:"4.5"},
+    3:{c:80, runs:256, windon:64, occ:320, cfd:1600, mauh:"4.8"},
+    4:{c:85, runs:272, windon:68, occ:340, cfd:1700, mauh:"5.1"},
+    5:{c:90, runs:288, windon:72, occ:360, cfd:1800, mauh:"5.4"},
+    6:{c:95, runs:304, windon:76, occ:380, cfd:1900, mauh:"5.7"},
+    7:{c:100, runs:320, windon:80, occ:400, cfd:2000, mauh:"6.0"},
+    8:{c:105, runs:336, windon:84, occ:420, cfd:2100, mauh:"6.3"},
+    9:{c:110, runs:352, windon:88, occ:440, cfd:2200, mauh:"6.6"},
+    10:{c:115, runs:368, windon:92, occ:460, cfd:2300, mauh:"6.9"}
+  };
+  var sel = document.getElementById('wt-pos');
+  function fmt(n){ return n.toLocaleString('en-GB'); }
+  function update(){
+    var d = scale[sel.value];
+    if(!d) return;
+    document.getElementById('wt-c').textContent = d.c + '%';
+    document.getElementById('wt-runs').textContent = fmt(d.runs);
+    document.getElementById('wt-windon').textContent = fmt(d.windon);
+    document.getElementById('wt-occ').textContent = fmt(d.occ);
+    document.getElementById('wt-cfd').textContent = fmt(d.cfd);
+    document.getElementById('wt-mauh').textContent = d.mauh;
+  }
+  sel.addEventListener('change', update);
+  update();
+})();
+</script>
+</body>
+</html>
